@@ -1,0 +1,1 @@
+# kinyatta_properties_frontend
